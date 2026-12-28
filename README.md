@@ -22,7 +22,9 @@
 <img width="472" height="459" alt="Screenshot 2026-12-06 214749" src="https://github.com/user-attachments/assets/95a94035-3cf3-4c51-8af1-eee5265c0d4c" />
 <img width="410" height="424" alt="Screenshot 2026-12-06 214817" src="https://github.com/user-attachments/assets/84be38ea-779f-4811-a765-ee493a46a645" />
 
+### pr8 output
 
+<img width="874" height="360" alt="Screenshot 2026-12-28 221358" src="https://github.com/user-attachments/assets/5f2f5225-f221-47d4-9d81-26664c77f370" />
 
 
 
