@@ -132,7 +132,7 @@ while True:
         print("4. Append File")
 
         op = int(input("Enter choice: "))
-        #name = input("Enter file name: ")
+        
 
         if op == 1:
             name = input("File name: ")
@@ -166,8 +166,7 @@ while True:
             print("1. math")
             print("2. random")
             print("3. datetime")
-            print("4. mytools")
-
+           
         name = input("Enter module name: ")
 
         if name == "math":
@@ -176,8 +175,7 @@ while True:
             print(dir(random))
         elif name == "datetime":
             print(dir(datetime))
-        elif name == "mytools":
-            print(dir(mytools))
+        
         else:
             print("Module not found!")
 
