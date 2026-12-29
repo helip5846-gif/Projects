@@ -26,6 +26,14 @@
 
 <img width="874" height="360" alt="Screenshot 2026-12-28 221358" src="https://github.com/user-attachments/assets/5f2f5225-f221-47d4-9d81-26664c77f370" />
 
+### pr9 output
+
+<img width="230" height="300" alt="Screenshot 2026-12-29 122241" src="https://github.com/user-attachments/assets/32843dba-5a19-417b-b68a-2dd57de4a010" />
+<img width="235" height="359" alt="Screenshot 2026-12-29 122306" src="https://github.com/user-attachments/assets/be909bff-9d72-4383-bfa9-d664c4cea5a9" />
+<img width="226" height="347" alt="Screenshot 2026-12-29 122322" src="https://github.com/user-attachments/assets/13f3edba-4653-4c15-9c04-8d0807771c1e" />
+<img width="203" height="352" alt="Screenshot 2026-12-29 122343" src="https://github.com/user-attachments/assets/624d40b5-936a-45dc-b35b-580588eb90e4" />
+
+
 ### final pr output
 
 <img width="608" height="245" alt="Screenshot 2026-12-28 230434" src="https://github.com/user-attachments/assets/dc6fae3b-f9d8-419a-85a3-d748af750af2" />
